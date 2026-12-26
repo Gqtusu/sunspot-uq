@@ -1,0 +1,15 @@
+图3-1 月度太阳黑子序列及 STL 分解结果图 -> fig_3_1_stl_decomposition.png
+图3-2 数据集时间顺序划分示意图 -> fig_3_2_data_split_schematic.png
+图3-3 滑动窗口样本构造示意图 -> fig_3_3_sliding_window_schematic.png
+图4-1 CNN-LSTM 概率预测模型结构图 -> fig_4_1_model_structure.png
+图6-1 训练集与验证集损失变化曲线 -> fig_6_1_loss_curve.png
+图6-2 测试集真实值、预测均值及预测区间对比图 -> fig_6_2_prediction_interval.png
+图6-3 测试集不确定性分量变化图 -> fig_6_3_uncertainty_components.png
+图6-4 测试集绝对误差变化曲线 -> fig_6_4_absolute_error_curve.png
+图6-5 测试集真实值与预测值散点对比图 -> fig_6_5_truth_vs_prediction_scatter.png
+表6-1 本文模型测试结果汇总 -> table_6_1_metrics.csv
+表6-1 预览图 -> table_6_1_metrics_preview.png
+表6-2 不同模型预测性能对比 -> table_6_2_model_comparison.csv
+表6-2 预览图 -> table_6_2_model_comparison_preview.png
+表6-2 分析版CSV -> table_6_2_model_comparison_detailed.csv
+表6-2 分析版预览图 -> table_6_2_model_comparison_detailed_preview.png
