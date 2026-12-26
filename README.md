@@ -133,11 +133,6 @@
 完整配置见 `results/config.csv`。
 
 
-
-\## 目录结构
-
-
-
 \## 目录结构
 
 
@@ -158,33 +153,33 @@ sunspot-uq/
 
 └─ results/
 
-&#x20;  ├─ config.csv                          # 超参数配置
+  ├─ config.csv                          # 超参数配置
 
-&#x20;  ├─ table\_6\_1\_metrics.csv               # 本文模型指标（RMSE / MAE / R²）
+  ├─ table\_6\_1\_metrics.csv               # 本文模型指标（RMSE / MAE / R²）
 
-&#x20;  ├─ table\_6\_1\_prediction\_details.csv    # 逐点预测明细（真值/均值/区间/两类不确定性）
+  ├─ table\_6\_1\_prediction\_details.csv    # 逐点预测明细（真值/均值/区间/两类不确定性）
 
-&#x20;  ├─ table\_6\_2\_model\_comparison.csv      # 四基线对比
+  ├─ table\_6\_2\_model\_comparison.csv      # 四基线对比
 
-&#x20;  ├─ table\_6\_2\_model\_comparison\_detailed.csv
+  ├─ table\_6\_2\_model\_comparison\_detailed.csv
 
-&#x20;  ├─ fig\_3\_1\_stl\_decomposition.png       # STL 分解
+  ├─ fig\_3\_1\_stl\_decomposition.png       # STL 分解
 
-&#x20;  ├─ fig\_3\_2\_data\_split\_schematic.png    # 数据划分示意
+  ├─ fig\_3\_2\_data\_split\_schematic.png    # 数据划分示意
 
-&#x20;  ├─ fig\_3\_3\_sliding\_window\_schematic.png# 滑窗构造示意
+  ├─ fig\_3\_3\_sliding\_window\_schematic.png# 滑窗构造示意
 
-&#x20;  ├─ fig\_4\_1\_model\_structure.png         # 模型结构
+  ├─ fig\_4\_1\_model\_structure.png         # 模型结构
 
-&#x20;  ├─ fig\_6\_1\_loss\_curve.png
+  ├─ fig\_6\_1\_loss\_curve.png
 
-&#x20;  ├─ fig\_6\_2\_prediction\_interval.png
+  ├─ fig\_6\_2\_prediction\_interval.png
 
-&#x20;  ├─ fig\_6\_3\_uncertainty\_components.png
+  ├─ fig\_6\_3\_uncertainty\_components.png
 
-&#x20;  ├─ fig\_6\_4\_absolute\_error\_curve.png
+  ├─ fig\_6\_4\_absolute\_error\_curve.png
 
-&#x20;  └─ fig\_6\_5\_truth\_vs\_prediction\_scatter.png
+  └─ fig\_6\_5\_truth\_vs\_prediction\_scatter.png
 
 ```
 
