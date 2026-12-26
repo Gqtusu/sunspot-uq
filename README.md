@@ -5,7 +5,14 @@
 本科毕业论文项目：对月度太阳黑子数序列做概率预测，在点预测之外同时输出认知/偶然不确定性与预测区间，并与四个基线模型对比。
 
 
+## 说明
 
+- 本仓库公开方法、超参数、结果表与图表；
+- 训练与评估源码不随仓库公开，面试或合作时可按需提供，可现场演示运行；
+- 复现方式：`pip install -r requirements.txt` 后运行 `python sunspot_uq.py`，
+  读取 `datasets/SN_m_tot_V2.0.csv`，结果写入 `results/`，CPU 数分钟可跑完。
+
+  
 \## 结果
 
 
@@ -141,7 +148,7 @@
 
 sunspot-uq/
 
-├─ sunspot\_uq.py            # 训练 + 评估 + 出图（主程序）
+├─ sunspot\_uq.py            #  主程序（不随仓库公开）
 
 ├─ requirements.txt
 
