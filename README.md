@@ -9,7 +9,7 @@
 
 - 本仓库公开方法、超参数、结果表与图表；
 - 本仓库为本科毕业设计展示仓库，代码由本人独立完成、独立调试；
-- 上传前已逐项检查：不含本机路径（C:\Users\…）、API 密钥/token、账号口令与个人信息；
+- 上传前已逐项检查：不含本机路径（C:\Users\…）、账号口令与个人信息；
 - 所用数据为 SILSO 公开数据集，不含任何真实用户数据或涉密资料；
 - 复现方式：`pip install -r requirements.txt` 后运行 `python sunspot_uq.py`，
   读取 `datasets/SN_m_tot_V2.0.csv`，结果写入 `results/`，CPU 数分钟可跑完。
